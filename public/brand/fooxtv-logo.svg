@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#e0a93b"/>
+  <path d="M18 14h28v10H29v8h13v10H29v10H18z" fill="#0b1a14"/>
+  <path d="M36 44l11 6.5-11 6.5z" fill="#0b1a14"/></g>
+  <text x="76" y="43" font-family="Rubik, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f1f4ea">Foox</text>
+  <rect x="152" y="18" width="46" height="30" rx="7" fill="#e0a93b"/>
+  <text x="175" y="40" text-anchor="middle" font-family="Rubik, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0b1a14">TV</text>
+</svg>

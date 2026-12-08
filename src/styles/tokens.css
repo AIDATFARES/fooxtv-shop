@@ -1,0 +1,54 @@
+/* FooxTV design tokens: deep forest green, solid warm-gold accent with a soft sage, 8-12px corners */
+:root {
+  --bg: #0b1a14;
+  --bg-2: #10241c;
+  --bg-3: #163026;
+  --panel: #132a21;
+  --panel-2: #1b372c;
+  --surface: rgba(19, 42, 33, 0.6);
+  --surface-2: rgba(27, 42, 61, 0.65);
+  --border: rgba(200, 225, 205, 0.12);
+  --border-strong: rgba(200, 225, 205, 0.24);
+
+  --text: #f1f4ea;
+  --text-2: #cfdccf;
+  --muted: #a2b8a8;
+
+  --c1: #e0a93b;        /* warm gold */
+  --c1-deep: #9a6b00;
+  --c2: #a9c9a4;        /* soft sage */
+  --c3: #d4e6d0;        /* warm light */
+  --c3-soft: #e6f1e2;
+  --ink: #0b1a14;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #e0a93b;
+  --grad-warm: #e0a93b;
+  --grad-text: linear-gradient(#ecc572, #ecc572);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
